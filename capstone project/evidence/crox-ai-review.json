@@ -1,0 +1,9 @@
+{
+  "prompt": "You are reviewing the CROX operating thesis for Meridian's paper pilot.\nThe analyst's historical entry rule requires two subsequent reported quarters of\nCrocs Brand growth of at least 2%, HEYDUDE revenue declining no more than 5%, and\ngross margin of at least 57%. The supplied evidence does not cover those future\nquarters. The numerical portfolio decision is handled separately.\n\nCompare the evidence and choose the single most decision-relevant operating\nuncertainty to investigate next. Explain which potential explanation the next\nreport should help distinguish, and turn that into one concrete analyst question.\nUse only the supplied evidence. Do not invent facts, prices, weights, or recommend\ntrades. Return plain JSON with exactly four string keys: evidence_id, quote,\nuncertainty, question. Copy quote verbatim from the chosen evidence record.\nKeep uncertainty and question to one short sentence each.\n\nFrozen Project 1 evidence (analyst summaries of reported results):\n{\n  \"Q2_BRANDS\": \"In Q2 2026, Crocs Brand revenue grew 4.3% and HEYDUDE revenue fell 5.7%.\",\n  \"Q2_WHOLESALE\": \"In Q2 2026, HEYDUDE wholesale revenue fell 17.2%.\",\n  \"Q2_MARGIN\": \"In Q2 2026, gross margin fell to 59.4% from 61.7%.\",\n  \"FY25_HEYDUDE\": \"In FY2025, HEYDUDE revenue fell 13.3%.\"\n}",
+  "route": "Purdue API",
+  "model": "gpt-oss:120b",
+  "raw": "{\n  \"evidence_id\": \"Q2_BRANDS\",\n  \"quote\": \"In Q2 2026, Crocs Brand revenue grew 4.3% and HEYDUDE revenue fell 5.7%.\",\n  \"uncertainty\": \"Will HEYDUDE revenue decline improve to ≤5% in the next quarter?\",\n  \"question\": \"Will HEYDUDE revenue decline be 5% or less in the upcoming quarter?\"\n}",
+  "reviewed_at_utc": "2026-12-09T22:19:50.565091+00:00",
+  "validation": "Source quote verified",
+  "analyst_accepted": false
+}
