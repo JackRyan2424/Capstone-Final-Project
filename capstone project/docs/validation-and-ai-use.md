@@ -74,7 +74,9 @@ Purdue and Codex both identified HEYDUDE as worth investigating. Purdue focused 
 
 Local replay verified December 8, 2026, on Windows with Python 3.12 and Streamlit 1.66.0 using dependencies installed from `project2/requirements.txt` into a temporary directory. The unrestricted dependency install resolved a network restriction on the first attempt. The integrated app reproduced the $119.11 price ceiling, −11.32% combined selloff and −10.04% sticky-inflation result at the default 1% position and zero WACC adjustment.
 
-The four capstone tests, 17 reused Crocs tests, and five reused Meridian tests passed. Streamlit AppTest verified that the historical baseline renders, the Purdue credential form is available, and the baseline paper position is 0%. A local HTTP health check also passed. A fresh GitHub clone and reviewer-access verification are pending publication.
+The four capstone tests, 17 reused Crocs tests, and five reused Meridian tests passed. Streamlit AppTest verified that the historical baseline renders, the Purdue credential form is available, and the baseline paper position is 0%. A local HTTP health check also passed. On December 9, 2026, I verified reviewer access by downloading a fresh public GitHub archive of [commit 1a51a02](https://github.com/JackRyan2424/Capstone-Final-Project/commit/1a51a02310d11d0f86561f6e4b5c9928189c4833).
+
+From the extracted archive, all four capstone tests passed and Streamlit AppTest reproduced both WACC cases: −11.32% and −10.04% at 0.00, then −11.40% and −10.12% at +1.00. The test used the existing isolated dependency installation and required no Purdue credentials.
 
 ### Integrated screening evidence
 
