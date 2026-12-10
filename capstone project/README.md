@@ -10,11 +10,11 @@ Should Meridian replace part of its global equity index allocation with Crocs in
 
 ## Reused source
 
-- `project2/` contains the unchanged Meridian Streamlit app, portfolio and ALFRED logic, training inputs, dependencies, and tests from Project 2.
+- `project2/` contains the reused Meridian portfolio and ALFRED logic, training inputs, and dependency file. The integrated Streamlit entry point is `app.py` alongside this README.
 - `crocs/` contains the unchanged Project 1 valuation model, inputs, and tests.
 - `docs/` contains the capstone submission drafts.
 
-Run the integrated app from this folder with Python 3.11 or newer:
+After downloading the repository, open a shell in its `capstone project` folder, where this README and `app.py` are located. Use Python 3.11 or newer and run:
 
 ```powershell
 python -m pip install -r project2/requirements.txt
